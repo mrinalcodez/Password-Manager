@@ -1,0 +1,9 @@
+{
+  "name": "app",
+  "description": "VaultCS Python Launcher",
+  "path": "C:\\Program Files\\vaultcs_launcher.bat",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://ojnbhjiahgkipdmdjepbociikijdfkgc/"
+  ]
+}
