@@ -45,4 +45,4 @@ This design balances convenience with strong security.
 
 
 ## Github link for our project
-git@github.com:mrinalcodez/Password-Manager.git
+[git@github.com:mrinalcodez/Password-Manager.git](https://github.com/mrinalcodez/Password-Manager.git)
